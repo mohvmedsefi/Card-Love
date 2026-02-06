@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cute Question Card</title>
+
+  <style>
+    body {
+      height: 100vh;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+      font-family: Arial, sans-serif;
+    }
+
+    .card {
+      background: rgb(255, 36, 244);
+      height: 380px;
+      width: 500px;
+      text-align: center;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      position: relative;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+    }
+
+    .buttons {
+      margin-top: 20px;
+      position: relative;
+      height: 60px;
+    }
+
+    input[type="button"] {
+      padding: 15px 30px;
+      border: solid black 2px;
+      border-radius: 10px;
+      font-size: 23px;
+      cursor: pointer;
+      margin-right: -10px;
+    }
+
+    #yesBtn {
+      background-color: #ff6f91;
+      color: white;
+      margin-right: 10px;
+    }
+    #yesBtn:hover{
+        background-color: white;
+        color: #FF00FF;
+
+    }
+
+    #noBtn {
+      background-color: #ccc;
+      position: absolute;
+    }
+
+    #message {
+      margin-top: 20px;
+      font-size: 18px;
+      color: black;
+      display: none;
+    }
+    h1{
+        text-align: center;
+        font-size: 25px;
+
+    }
+    p{
+        margin-right: 5px;
+        margin-left: 5px;
+        font-size: 20px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        background-color: rgba(255, 44, 244, 0.507);
+
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+    <h1>For U love.(Ritaaaaaaaa)</h1>
+    <p>When i tell you Ilove u i don't say it out of habit I say it to remind u that you are the best thing that has ever
+        happened to me. No matter where u are a part of me will alwaysbe with you.</p>
+    <h2>Do you want us to be?💖</h2>
+
+    <div class="buttons">
+      <input type="button" id="yesBtn" value="Yes">
+      <input type="button" id="noBtn" value="No">
+    </div>
+
+    <div id="message">Yayyy!! I swear To God You made my day Ritaa💘</div>
+  </div>
+
+  <script>
+    const yesBtn = document.getElementById("yesBtn");
+    const noBtn = document.getElementById("noBtn");
+    const message = document.getElementById("message");
+
+    yesBtn.onclick = () => {
+      message.style.display = "block";
+    };
+
+    noBtn.onmouseover = () => {
+      const x = Math.random() * 400;
+      const y = Math.random() * 170;
+
+      noBtn.style.left = x + "px";
+      noBtn.style.top = y + "px";
+    };
+  </script>
+
+</body>
+</html>
